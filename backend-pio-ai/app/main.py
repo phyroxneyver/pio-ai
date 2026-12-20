@@ -31,6 +31,8 @@ from .services.aves import (
 from .models.aves import Ave
 from .core.ml import ml_models
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Ciclo de vida de FastAPI para cargar el modelo de IA (Hot Model)."""

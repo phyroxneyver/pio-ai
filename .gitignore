@@ -42,9 +42,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files
-.env*
-.env
-.env.local
 
 # vercel
 .vercel
@@ -62,3 +59,4 @@ tareas.md
 "node_modules/" 
 "package-lock.json" 
 .claude
+config.bat
